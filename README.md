@@ -5,6 +5,7 @@
 # hello world, i'm bowen :^D
 
 computer engineering & mathematics @ ucf  
+amd research at ucf, knight hacks vice president
 interested in gpus, hpc, ai/ml, and low-level programming
 
 ### previously interned at
